@@ -6,7 +6,6 @@
 /services/horizon/horizon
 /services/horizon/stellar-horizon
 **bucket-cache/
-.vscode
 .idea
 debug
 .bundle
@@ -22,3 +21,5 @@ debug
 *.conf
 *.lock
 .proto_checksums
+config.bat
+node_modules
